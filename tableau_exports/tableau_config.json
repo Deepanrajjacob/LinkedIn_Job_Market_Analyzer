@@ -1,0 +1,109 @@
+{
+  "workbook_name": "LinkedIn Job Market Trends Analysis",
+  "created_date": "2025-10-11T13:30:21.459322",
+  "description": "Comprehensive analysis of job market trends and skill demands from LinkedIn data",
+  "data_sources": {
+    "job_details": {
+      "file_path": "job_details.csv",
+      "columns": [
+        "title",
+        "company",
+        "location"
+      ],
+      "row_count": 2,
+      "data_types": {
+        "title": "object",
+        "company": "object",
+        "location": "object"
+      }
+    },
+    "skill_frequency": {
+      "file_path": "skill_frequency.csv",
+      "columns": [
+        "skill",
+        "frequency"
+      ],
+      "row_count": 2,
+      "data_types": {
+        "skill": "object",
+        "frequency": "int64"
+      }
+    }
+  },
+  "dashboards": [
+    {
+      "name": "Job Market Overview",
+      "description": "High-level view of job market trends",
+      "worksheets": [
+        "job_title_distribution",
+        "location_analysis",
+        "company_ranking"
+      ]
+    },
+    {
+      "name": "Skill Demand Analysis",
+      "description": "Detailed analysis of skill demands and trends",
+      "worksheets": [
+        "skill_frequency",
+        "skill_growth_trends",
+        "skills_by_role"
+      ]
+    },
+    {
+      "name": "Remote Work Insights",
+      "description": "Analysis of remote work trends and skill requirements",
+      "worksheets": [
+        "remote_work_analysis",
+        "remote_skills_comparison"
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "name": "job_title_distribution",
+      "title": "Job Title Distribution",
+      "data_source": "job_details",
+      "chart_type": "horizontal_bar",
+      "x_axis": "job_title",
+      "y_axis": "COUNT(Number of Records)",
+      "color": "job_title"
+    },
+    {
+      "name": "skill_frequency",
+      "title": "Top Skills by Frequency",
+      "data_source": "skill_frequency",
+      "chart_type": "horizontal_bar",
+      "x_axis": "frequency",
+      "y_axis": "skill",
+      "color": "frequency",
+      "sort": "desc"
+    },
+    {
+      "name": "skill_growth_trends",
+      "title": "Skill Growth Trends",
+      "data_source": "skill_frequency",
+      "chart_type": "scatter",
+      "x_axis": "frequency",
+      "y_axis": "growth_potential",
+      "color": "skill",
+      "size": "demand_score"
+    },
+    {
+      "name": "location_analysis",
+      "title": "Job Distribution by Location",
+      "data_source": "job_details",
+      "chart_type": "pie",
+      "category": "location",
+      "value": "COUNT(Number of Records)"
+    },
+    {
+      "name": "remote_work_analysis",
+      "title": "Remote Work vs Skills",
+      "data_source": "remote_work_analysis",
+      "chart_type": "horizontal_bar",
+      "x_axis": "remote_percentage",
+      "y_axis": "skill",
+      "color": "remote_percentage"
+    }
+  ]
+}

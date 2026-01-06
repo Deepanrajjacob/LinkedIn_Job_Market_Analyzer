@@ -1,0 +1,49 @@
+metric,category,value,percentage
+job_title,Product Manager,169,2.913793103448276
+job_title,DevOps Engineer,161,2.775862068965517
+job_title,Security Engineer,168,2.896551724137931
+job_title,Frontend Developer,174,3.0
+job_title,Business Analyst,180,3.103448275862069
+job_title,Test Engineer,153,2.6379310344827585
+job_title,Cybersecurity Analyst,173,2.9827586206896552
+job_title,Machine Learning Engineer,168,2.896551724137931
+job_title,Cloud Engineer,164,2.8275862068965516
+job_title,Senior Product Manager,144,2.4827586206896552
+job_title,Technical Lead,159,2.741379310344828
+job_title,Android Developer,180,3.103448275862069
+job_title,UX Designer,157,2.706896551724138
+job_title,Data Engineer,197,3.3965517241379315
+job_title,Product Designer,148,2.5517241379310347
+job_title,Senior Software Engineer,147,2.5344827586206895
+job_title,iOS Developer,172,2.9655172413793105
+job_title,Technical Product Manager,170,2.9310344827586206
+job_title,Data Scientist,154,2.655172413793103
+job_title,Solution Architect,145,2.5
+job_title,Senior Data Scientist,159,2.741379310344828
+job_title,IT Support,161,2.775862068965517
+job_title,Lead Software Engineer,153,2.6379310344827585
+job_title,Senior DevOps Engineer,157,2.706896551724138
+job_title,Analytics Engineer,155,2.6724137931034484
+job_title,Mobile Developer,146,2.5172413793103448
+job_title,Full Stack Developer,170,2.9310344827586206
+job_title,Data Analyst,165,2.844827586206897
+job_title,Systems Analyst,138,2.379310344827586
+job_title,UI Designer,151,2.603448275862069
+job_title,Automation Engineer,151,2.603448275862069
+job_title,Software Engineer,165,2.844827586206897
+job_title,QA Engineer,149,2.5689655172413794
+job_title,Senior Data Engineer,171,2.9482758620689653
+job_title,Backend Developer,159,2.741379310344828
+job_title,Engineering Manager,167,2.8793103448275863
+location,"New York, NY",455,7.844827586206897
+location,"Austin, TX",471,8.120689655172415
+location,"Boston, MA",465,8.017241379310343
+location,"Chicago, IL",463,7.982758620689655
+location,"London, UK",517,8.913793103448276
+location,"Toronto, ON",502,8.655172413793103
+location,"San Francisco, CA",503,8.672413793103448
+location,"Denver, CO",459,7.913793103448276
+location,"Los Angeles, CA",541,9.327586206896552
+location,"Seattle, WA",512,8.827586206896552
+location,"Vancouver, BC",456,7.862068965517241
+location,"Berlin, Germany",456,7.862068965517241

@@ -1,0 +1,70 @@
+{
+  "linkedin_api": {
+    "base_url": "https://api.linkedin.com/v2",
+    "api_key": "",
+    "rate_limit": 100,
+    "note": "Add your LinkedIn API credentials here for production use"
+  },
+  "analysis": {
+    "skills_keywords": [
+      "Python", "JavaScript", "React", "Node.js", "AWS", "Docker", 
+      "Kubernetes", "Machine Learning", "Data Science", "SQL",
+      "Java", "C++", "Go", "Rust", "TypeScript", "Angular", "Vue.js",
+      "Spring Boot", "Django", "Flask", "FastAPI", "GraphQL", "REST API",
+      "Microservices", "DevOps", "CI/CD", "Jenkins", "GitLab", "GitHub Actions",
+      "Terraform", "Ansible", "Prometheus", "Grafana", "Elasticsearch",
+      "Kafka", "Redis", "MongoDB", "PostgreSQL", "MySQL", "DynamoDB",
+      "TensorFlow", "PyTorch", "Scikit-learn", "Pandas", "NumPy",
+      "Tableau", "Power BI", "Apache Spark", "Hadoop", "Airflow",
+      "Azure", "Google Cloud", "Firebase", "Heroku", "Netlify",
+      "Jira", "Confluence", "Slack", "Microsoft Teams", "Zoom",
+      "Figma", "Sketch", "Adobe XD", "InVision", "Zeplin",
+      "Selenium", "Jest", "Cypress", "Postman", "Swagger",
+      "Linux", "Windows", "macOS", "Ubuntu", "CentOS",
+      "Git", "SVN", "Mercurial", "Bitbucket", "GitHub"
+    ],
+    "job_titles": [
+      "Software Engineer", "Senior Software Engineer", "Lead Software Engineer",
+      "Data Scientist", "Senior Data Scientist", "Machine Learning Engineer",
+      "DevOps Engineer", "Senior DevOps Engineer", "Cloud Engineer",
+      "Full Stack Developer", "Backend Developer", "Frontend Developer",
+      "Data Engineer", "Senior Data Engineer", "Analytics Engineer",
+      "Product Manager", "Senior Product Manager", "Technical Product Manager",
+      "Technical Lead", "Engineering Manager", "Solution Architect",
+      "QA Engineer", "Test Engineer", "Automation Engineer",
+      "Mobile Developer", "iOS Developer", "Android Developer",
+      "UX Designer", "UI Designer", "Product Designer",
+      "Data Analyst", "Business Analyst", "Systems Analyst",
+      "Security Engineer", "Cybersecurity Analyst", "IT Support"
+    ],
+    "locations": [
+      "United States", "Canada", "United Kingdom", "Germany", "Australia",
+      "Netherlands", "Sweden", "Switzerland", "France", "Ireland",
+      "San Francisco", "New York", "Seattle", "Austin", "Boston",
+      "Chicago", "Los Angeles", "Denver", "Toronto", "Vancouver",
+      "London", "Berlin", "Amsterdam", "Stockholm", "Zurich"
+    ]
+  },
+  "tableau": {
+    "export_format": "csv",
+    "include_metadata": true,
+    "date_format": "%Y-%m-%d",
+    "number_format": "%.2f"
+  },
+  "visualization": {
+    "chart_colors": [
+      "#0077b5", "#005885", "#28a745", "#ffc107", "#dc3545",
+      "#6f42c1", "#fd7e14", "#20c997", "#17a2b8", "#6c757d"
+    ],
+    "default_chart_height": 400,
+    "max_skills_display": 15,
+    "max_locations_display": 8
+  },
+  "data_processing": {
+    "min_skill_frequency": 2,
+    "skill_similarity_threshold": 0.8,
+    "max_job_descriptions": 1000,
+    "cache_results": true,
+    "cache_duration_hours": 24
+  }
+}

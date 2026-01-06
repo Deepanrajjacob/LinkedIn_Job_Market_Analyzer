@@ -1,0 +1,59 @@
+{
+  "title": "LinkedIn Job Market Analysis - Data Dictionary",
+  "created_date": "2025-10-11T13:30:21.474324",
+  "description": "Complete description of all exported datasets and their fields",
+  "datasets": {
+    "job_details": {
+      "description": "Complete job posting information including titles, companies, locations, and requirements",
+      "row_count": 2,
+      "columns": {
+        "title": {
+          "description": "Job title or position name",
+          "data_type": "object",
+          "sample_values": [
+            "Software Engineer",
+            "Data Scientist"
+          ]
+        },
+        "company": {
+          "description": "Company name",
+          "data_type": "object",
+          "sample_values": [
+            "Tech Corp",
+            "Data Inc"
+          ]
+        },
+        "location": {
+          "description": "Geographic location",
+          "data_type": "object",
+          "sample_values": [
+            "SF",
+            "NYC"
+          ]
+        }
+      }
+    },
+    "skill_frequency": {
+      "description": "Aggregated skill demand data with frequency counts and trend metrics",
+      "row_count": 2,
+      "columns": {
+        "skill": {
+          "description": "Individual skill name",
+          "data_type": "object",
+          "sample_values": [
+            "Python",
+            "JavaScript"
+          ]
+        },
+        "frequency": {
+          "description": "Number of times the skill appears in job postings",
+          "data_type": "int64",
+          "sample_values": [
+            10,
+            8
+          ]
+        }
+      }
+    }
+  }
+}
